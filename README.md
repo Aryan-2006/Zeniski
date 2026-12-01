@@ -14,7 +14,7 @@ Zeniski - AI-Powered Task Management Platform
 
 **Zeniski** is a modern, intelligent task management platform built with Next.js 15 that combines productivity features with AI-powered roadmap generation. Streamline your workflow with an intuitive dashboard, smart task organization, and automated planning assistance.
 
-[🚀 Live Demo](https://zeniski.vercel.app) • [📖 Documentation](#-getting-started) • [🐛 Report Bug](https://github.com/Demigod1410/zeniski/issues) • [✨ Request Feature](https://github.com/Demigod1410/zeniski/issues)
+• [📖 Documentation](#-getting-started)
 
 </div>
 
@@ -206,8 +206,6 @@ zeniski/
 | `pnpm start` | Start production server | Production |
 | `pnpm lint` | Run ESLint | Code quality |
 
-<<<<<<< HEAD
-Repository: [https://github.com/Demigod1410/zeniski.git](https://github.com/Demigod1410/zeniski.git)
 
 =======
 ### Development Commands
@@ -236,13 +234,6 @@ The project uses several configuration files:
 - `tsconfig.json` - TypeScript configuration
 - `components.json` - Shadcn/ui components configuration
 
-## 🚀 Deployment
-
-### Deploy on Vercel (Recommended)
-
-The easiest way to deploy Zeniski is using the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme):
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Demigod1410/zeniski)
 
 #### Manual Deployment Steps:
 1. Push your code to a GitHub repository
