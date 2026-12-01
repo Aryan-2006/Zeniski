@@ -354,70 +354,7 @@ pnpm install
 
 </details>
 
-## 🎯 Development Roadmap
 
-### Completed ✅
-- [x] Project Setup
-- [x] Amazing Landing Page
-- [x] Dashboard setup
-- [x] Auth and middleware
-- [x] Add Task
-- [x] AI Integration
-- [x] Generate Roadmap using AI
-
-### In Progress 🚧
-- [ ] Store tasks in the database
-- [ ] Task categories and tags
-- [ ] Advanced filtering and search
-- [ ] Team collaboration features
-- [ ] Mobile app development
-
-### Future Plans 🎯
-- [ ] Task automation and workflows
-- [ ] Advanced AI recommendations
-- [ ] Integration with third-party tools
-- [ ] Real-time notifications
-- [ ] Data visualization and insights
-
-## 🤝 Contributing
-
-We welcome contributions from the community! Here's how you can help make Zeniski better:
-
-### How to Contribute
-
-1. **Fork the repository**
-2. **Create your feature branch**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-3. **Commit your changes**
-   ```bash
-   git commit -m 'Add some amazing feature'
-   ```
-4. **Push to the branch**
-   ```bash
-   git push origin feature/amazing-feature
-   ```
-5. **Open a Pull Request**
-
-### Development Guidelines
-
-- Follow the existing code style and conventions
-- Write clear, descriptive commit messages
-- Add tests for new features when applicable
-- Update documentation as needed
-- Ensure your code passes all linting checks
-
-### Types of Contributions
-
-- 🐛 **Bug fixes**
-- ✨ **New features**
-- 📚 **Documentation improvements**
-- 🎨 **UI/UX enhancements**
-- ⚡ **Performance optimizations**
-- 🧪 **Test coverage improvements**
-
-For major changes, please open an issue first to discuss what you would like to change.
 
 ### Code of Conduct
 
