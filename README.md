@@ -1,6 +1,4 @@
-# Zeniski
-Zeniski is a modern, intelligent task management platform built with Next.js 15 that combines productivity features with AI-powered roadmap generation. Streamline your workflow with an intuitive dashboard, smart task organization, and automated planning assistance.
-Zeniski - AI-Powered Task Management Platform
+# Zeniski - AI-Powered Task Management Platform
 
 <div align="center">
 
@@ -14,7 +12,7 @@ Zeniski - AI-Powered Task Management Platform
 
 **Zeniski** is a modern, intelligent task management platform built with Next.js 15 that combines productivity features with AI-powered roadmap generation. Streamline your workflow with an intuitive dashboard, smart task organization, and automated planning assistance.
 
-• [📖 Documentation](#-getting-started)
+[🚀 Live Demo](https://zeniski.vercel.app) • [📖 Documentation](#-getting-started) • [🐛 Report Bug](https://github.com/Demigod1410/zeniski/issues) • [✨ Request Feature](https://github.com/Demigod1410/zeniski/issues)
 
 </div>
 
@@ -94,7 +92,14 @@ You'll also need accounts for:
 - **Google AI** - [Google AI Studio](https://makersuite.google.com/app/apikey) for Gemini API key
 
 ### Quick Start
-1**Install dependencies:**
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/Demigod1410/zeniski.git
+cd zeniski
+```
+
+2. **Install dependencies:**
 ```bash
 pnpm install
 # or
@@ -103,7 +108,7 @@ npm install
 yarn install
 ```
 
-2**Set up environment variables:**
+3. **Set up environment variables:**
 Create a `.env.local` file in the root directory:
 ```env
 # Clerk Authentication
@@ -122,7 +127,7 @@ GEMINI_API_KEY=your_gemini_api_key
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
-3**Run the development server:**
+4. **Run the development server:**
 ```bash
 pnpm dev
 # or
@@ -131,7 +136,7 @@ npm run dev
 yarn dev
 ```
 
-4**Open your browser:**
+5. **Open your browser:**
 Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
 
 ### Environment Variables Setup Guide
@@ -206,6 +211,8 @@ zeniski/
 | `pnpm start` | Start production server | Production |
 | `pnpm lint` | Run ESLint | Code quality |
 
+<<<<<<< HEAD
+Repository: [https://github.com/Demigod1410/zeniski.git](https://github.com/Demigod1410/zeniski.git)
 
 =======
 ### Development Commands
@@ -234,6 +241,13 @@ The project uses several configuration files:
 - `tsconfig.json` - TypeScript configuration
 - `components.json` - Shadcn/ui components configuration
 
+## 🚀 Deployment
+
+### Deploy on Vercel (Recommended)
+
+The easiest way to deploy Zeniski is using the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme):
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Demigod1410/zeniski)
 
 #### Manual Deployment Steps:
 1. Push your code to a GitHub repository
@@ -354,7 +368,70 @@ pnpm install
 
 </details>
 
+## 🎯 Development Roadmap
 
+### Completed ✅
+- [x] Project Setup
+- [x] Amazing Landing Page
+- [x] Dashboard setup
+- [x] Auth and middleware
+- [x] Add Task
+- [x] AI Integration
+- [x] Generate Roadmap using AI
+
+### In Progress 🚧
+- [ ] Store tasks in the database
+- [ ] Task categories and tags
+- [ ] Advanced filtering and search
+- [ ] Team collaboration features
+- [ ] Mobile app development
+
+### Future Plans 🎯
+- [ ] Task automation and workflows
+- [ ] Advanced AI recommendations
+- [ ] Integration with third-party tools
+- [ ] Real-time notifications
+- [ ] Data visualization and insights
+
+## 🤝 Contributing
+
+We welcome contributions from the community! Here's how you can help make Zeniski better:
+
+### How to Contribute
+
+1. **Fork the repository**
+2. **Create your feature branch**
+   ```bash
+   git checkout -b feature/amazing-feature
+   ```
+3. **Commit your changes**
+   ```bash
+   git commit -m 'Add some amazing feature'
+   ```
+4. **Push to the branch**
+   ```bash
+   git push origin feature/amazing-feature
+   ```
+5. **Open a Pull Request**
+
+### Development Guidelines
+
+- Follow the existing code style and conventions
+- Write clear, descriptive commit messages
+- Add tests for new features when applicable
+- Update documentation as needed
+- Ensure your code passes all linting checks
+
+### Types of Contributions
+
+- 🐛 **Bug fixes**
+- ✨ **New features**
+- 📚 **Documentation improvements**
+- 🎨 **UI/UX enhancements**
+- ⚡ **Performance optimizations**
+- 🧪 **Test coverage improvements**
+
+For major changes, please open an issue first to discuss what you would like to change.
 
 ### Code of Conduct
 
@@ -399,3 +476,5 @@ And all the contributors who help make this project better! 🌟
 ### 🤖 AI Roadmap Generation
 ![AI Roadmap](https://github.com/user-attachments/assets/d12a4a87-486c-46cf-8453-0c2e927889fa)
 *AI-powered roadmap generation for project planning*
+
+
